@@ -28,4 +28,4 @@ For local demonstrations only, use these seeded accounts (password `demo12345` f
 - Owner account: `owner`
 - Clerk account: `clerk`
 
-*Note: This is a development setup.*
+
